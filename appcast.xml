@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
 IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
 --><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>TD 01 Player</title><language>pt-BR</language>
-<item><title>Versão 3.6</title><pubDate>Sun, 27 Dec 2026 19:27:31 -0000</pubDate>
-<sparkle:version>352</sparkle:version><sparkle:shortVersionString>3.6</sparkle:shortVersionString><sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-<description><![CDATA[<h3>O que mudou</h3><ul><li>O botão Atualizar saiu do topo da janela</li><li>A busca manual fica no menu TD 01 Player &gt; Procurar atualizações…</li></ul>]]></description>
-<enclosure url="https://github.com/skillmoph/td01-player/releases/download/v3.6/TD-01-Player-3.6.zip" type="application/octet-stream" sparkle:edSignature="2o5IGipWqeTDjayu/RmcrnJ1Q+oQHn7TEYYLRjtVAsQxG3Eu5jmXz6LIs8HrwvTxirBAWtwnJH2SSG+69oUiAQ==" length="28397564"></enclosure></item>
+<item><title>Versão 3.7</title><pubDate>Sun, 27 Dec 2026 21:26:50 -0000</pubDate>
+<sparkle:version>353</sparkle:version><sparkle:shortVersionString>3.7</sparkle:shortVersionString><sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+<description><![CDATA[<h3>O que mudou</h3><ul><li>Som ativo: bateria e música agora saem mixadas e equalizadas, sem estourar</li><li>Cada peça tem o volume e o timbre acertados sozinhos ao abrir o kit</li><li>A música abre espaço para as batidas, então quem ouve percebe as duas</li><li>Nos alto-falantes do Mac, o bumbo aparece sem distorcer</li><li>Volume e equalização do seu fone não mudam mais o que os outros ouvem</li></ul>]]></description>
+<enclosure url="https://github.com/skillmoph/td01-player/releases/download/v3.7/TD-01-Player-3.7.zip" type="application/octet-stream" sparkle:edSignature="0T124q/4u2wWm6Nfv6EMY6jnnPC12aXHF26VVNlzHY5rw5Mbg2bw83EbWLJj/c9Wfkdfo3Wvi8hmj7ojhxMXAw==" length="28421266"></enclosure></item>
 </channel></rss><!-- sparkle-signatures:
-edSignature: ERi7bRNtZ8neLyXw5sosMqM7sKnh/7iMjxyaeH7c5Xfl92IUwq6w6f4REMpoD06zFL17VGvSZvfADzs6giRtDg==
-length: 1187
+edSignature: PHDA33n0GivQEziDAYfB7klyVFAgz3IypVL4yiwKTxUu8DNF51fXVD5c9/NOgXVDOcAPUvE14tzDd3fqkycVCA==
+length: 1443
 -->
