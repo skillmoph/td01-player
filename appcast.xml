@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>TD 01 Player</title><language>pt-BR</language>
+<item><title>Versão 3.5</title><pubDate>Sun, 27 Dec 2026 19:21:07 -0000</pubDate>
+<sparkle:version>351</sparkle:version><sparkle:shortVersionString>3.5</sparkle:shortVersionString><sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+<description><![CDATA[<h3>O que mudou</h3><ul><li>Primeira versão pública</li><li>Botão Atualizar e aviso automático de versão nova</li><li>Os sons são baixados pelo próprio app</li></ul>]]></description>
+<enclosure url="https://github.com/skillmoph/td01-player/releases/download/v3.5/TD-01-Player-3.5.zip" type="application/octet-stream" sparkle:edSignature="or40h/39a3Dz9Byw6XY8f+cOeFqvzqqDf6NueUCXYcWTTO87J9cpZaOUvPxgImkhmbLcwDwl1PTtDpL3YhKxDg==" length="28401170"></enclosure></item>
+</channel></rss><!-- sparkle-signatures:
+edSignature: yg82mbdw58HfplBRb+n+zZMNFI2Ryj2EXIoCln+djY+ZxEYHoFMXn8mYZMOoIUMR8laRHbdqd2lEN84+lrQIBg==
+length: 1199
+-->
