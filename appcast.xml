@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
 IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
 --><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>TD 01 Player</title><language>pt-BR</language>
-<item><title>Versão 3.7</title><pubDate>Sun, 27 Dec 2026 21:26:50 -0000</pubDate>
-<sparkle:version>353</sparkle:version><sparkle:shortVersionString>3.7</sparkle:shortVersionString><sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-<description><![CDATA[<h3>O que mudou</h3><ul><li>Som ativo: bateria e música agora saem mixadas e equalizadas, sem estourar</li><li>Cada peça tem o volume e o timbre acertados sozinhos ao abrir o kit</li><li>A música abre espaço para as batidas, então quem ouve percebe as duas</li><li>Nos alto-falantes do Mac, o bumbo aparece sem distorcer</li><li>Volume e equalização do seu fone não mudam mais o que os outros ouvem</li></ul>]]></description>
-<enclosure url="https://github.com/skillmoph/td01-player/releases/download/v3.7/TD-01-Player-3.7.zip" type="application/octet-stream" sparkle:edSignature="0T124q/4u2wWm6Nfv6EMY6jnnPC12aXHF26VVNlzHY5rw5Mbg2bw83EbWLJj/c9Wfkdfo3Wvi8hmj7ojhxMXAw==" length="28421266"></enclosure></item>
+<item><title>Versão 3.8</title><pubDate>Sun, 27 Dec 2026 23:33:49 -0000</pubDate>
+<sparkle:version>354</sparkle:version><sparkle:shortVersionString>3.8</sparkle:shortVersionString><sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+<description><![CDATA[<h3>O que mudou</h3><ul><li>Sons importados agora tocam como em um pad de sample: a batida nova corta a anterior e só a última vai até o fim</li></ul>]]></description>
+<enclosure url="https://github.com/skillmoph/td01-player/releases/download/v3.8/TD-01-Player-3.8.zip" type="application/octet-stream" sparkle:edSignature="TpZIE2IhDLIws8ZBa9BgN4MJIYD5MkL7OGVbm3KfVeNPsV9Wmy29IzjDwzYJNglbtEA2xCMT6a7CWsHRfPRICA==" length="28421418"></enclosure></item>
 </channel></rss><!-- sparkle-signatures:
-edSignature: PHDA33n0GivQEziDAYfB7klyVFAgz3IypVL4yiwKTxUu8DNF51fXVD5c9/NOgXVDOcAPUvE14tzDd3fqkycVCA==
-length: 1443
+edSignature: +rd4P0V/clFyK7SUStKl7dzQ282zXc7MwYzax05uEZ/0FxlW3Q6g/+ulKUpm+5RbulVAzGXopDZhN/lm+5eyCg==
+length: 1180
 -->
