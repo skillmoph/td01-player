@@ -15,7 +15,7 @@ Em Macs com chip Apple, o macOS pode pedir para instalar o Rosetta. Aceite.
 
 ## Atualizar
 
-O app avisa quando há uma versão nova e pergunta se você quer instalar. Para procurar na hora, clique em **Atualizar**, no topo da janela.
+O app avisa quando há uma versão nova e pergunta se você quer instalar. Para procurar na hora, use o menu **TD 01 Player > Procurar atualizações…**, na barra do Mac.
 
 ## Créditos
 
