@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
 IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
 --><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>TD 01 Player</title><language>pt-BR</language>
-<item><title>Versão 3.8</title><pubDate>Sun, 27 Dec 2026 23:33:49 -0000</pubDate>
-<sparkle:version>354</sparkle:version><sparkle:shortVersionString>3.8</sparkle:shortVersionString><sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-<description><![CDATA[<h3>O que mudou</h3><ul><li>Sons importados agora tocam como em um pad de sample: a batida nova corta a anterior e só a última vai até o fim</li></ul>]]></description>
-<enclosure url="https://github.com/skillmoph/td01-player/releases/download/v3.8/TD-01-Player-3.8.zip" type="application/octet-stream" sparkle:edSignature="TpZIE2IhDLIws8ZBa9BgN4MJIYD5MkL7OGVbm3KfVeNPsV9Wmy29IzjDwzYJNglbtEA2xCMT6a7CWsHRfPRICA==" length="28421418"></enclosure></item>
+<item><title>Versão 3.9</title><pubDate>Sun, 27 Dec 2026 23:46:46 -0000</pubDate>
+<sparkle:version>355</sparkle:version><sparkle:shortVersionString>3.9</sparkle:shortVersionString><sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+<description><![CDATA[<h3>O que mudou</h3><ul><li>Reverb em cada peça: no menu lateral, Reverb e Tamanho valem só para a peça escolhida</li><li>O reverb da peça se soma ao da bateria toda e também sai no Som ativo</li></ul>]]></description>
+<enclosure url="https://github.com/skillmoph/td01-player/releases/download/v3.9/TD-01-Player-3.9.zip" type="application/octet-stream" sparkle:edSignature="6mkMvgX13nFt3qB3KbFJ9upT4PfKVwKNzT0aTIL0lqe/4C0LoN2UebLg5cTWg3NFGIh/G8SqXYhz2NnnTNCWCQ==" length="28425362"></enclosure></item>
 </channel></rss><!-- sparkle-signatures:
-edSignature: +rd4P0V/clFyK7SUStKl7dzQ282zXc7MwYzax05uEZ/0FxlW3Q6g/+ulKUpm+5RbulVAzGXopDZhN/lm+5eyCg==
-length: 1180
+edSignature: Mfr0wqui9UfiiO2vEB14SzCHbirpyeTazkeYjHAJNZ9Bfa4WY+fe1k8xEELlrwLGDSWsi1/xq55IO8SB6m7RCA==
+length: 1233
 -->
