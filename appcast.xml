@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
 IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
 --><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>TD 01 Player</title><language>pt-BR</language>
-<item><title>Versão 3.9</title><pubDate>Sun, 27 Dec 2026 23:46:46 -0000</pubDate>
-<sparkle:version>355</sparkle:version><sparkle:shortVersionString>3.9</sparkle:shortVersionString><sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-<description><![CDATA[<h3>O que mudou</h3><ul><li>Reverb em cada peça: no menu lateral, Reverb e Tamanho valem só para a peça escolhida</li><li>O reverb da peça se soma ao da bateria toda e também sai no Som ativo</li></ul>]]></description>
-<enclosure url="https://github.com/skillmoph/td01-player/releases/download/v3.9/TD-01-Player-3.9.zip" type="application/octet-stream" sparkle:edSignature="6mkMvgX13nFt3qB3KbFJ9upT4PfKVwKNzT0aTIL0lqe/4C0LoN2UebLg5cTWg3NFGIh/G8SqXYhz2NnnTNCWCQ==" length="28425362"></enclosure></item>
+<item><title>Versão 3.10</title><pubDate>Mon, 28 Dec 2026 00:11:58 -0000</pubDate>
+<sparkle:version>356</sparkle:version><sparkle:shortVersionString>3.10</sparkle:shortVersionString><sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+<description><![CDATA[<h3>O que mudou</h3><ul><li>Na lista Som de cada peça agora estão todas as peças da bateria: uma peça pode tocar o som de outra</li><li>Volume, afinação, posição e reverb continuam sendo os da peça que você toca</li></ul>]]></description>
+<enclosure url="https://github.com/skillmoph/td01-player/releases/download/v3.10/TD-01-Player-3.10.zip" type="application/octet-stream" sparkle:edSignature="AfARveyhVCyups8d2hl9Bkr5xHokjkqmg+NyrDSJjG9C3lM8nVZKVXtZKojvHSno60XcxRnaTdAa2KPdFcHRBQ==" length="28435265"></enclosure></item>
 </channel></rss><!-- sparkle-signatures:
-edSignature: Mfr0wqui9UfiiO2vEB14SzCHbirpyeTazkeYjHAJNZ9Bfa4WY+fe1k8xEELlrwLGDSWsi1/xq55IO8SB6m7RCA==
-length: 1233
+edSignature: RNdCVCa7zrBhlnrjd/dm+CVpaRXdyK5wTu+kdLelrewBU7FVI0E31sW6qGDgxrH68ZxU3eQHP3agVNDWR3LeAQ==
+length: 1262
 -->
