@@ -4,6 +4,8 @@ App de Mac para tocar a bateria eletrônica Roland TD-1 com sons de estúdio: ki
 
 **[Baixar o TD 01 Player](https://github.com/skillmoph/td01-player/releases/latest/download/TD-01-Player.dmg)** (macOS 13 ou mais novo)
 
+**Site:** https://td1player.vercel.app
+
 ## Instalar
 
 1. Abra o arquivo baixado e arraste o **TD 01 Player** para **Aplicativos**.
